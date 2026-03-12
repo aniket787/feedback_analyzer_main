@@ -1,0 +1,6 @@
+com/feedback/model/Feedback.class
+com/feedback/service/FeedbackService.class
+com/feedback/controller/FeedbackController.class
+com/feedback/repository/FeedbackRepository.class
+com/feedback/util/SentimentAnalyzer.class
+com/feedback/FeedbackAnalyzerApplication.class
